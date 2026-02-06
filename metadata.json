@@ -1,0 +1,5 @@
+{
+  "name": "Tamagotchi Clone",
+  "description": "A retro-style virtual pet simulation with pixel art graphics, built with React and HTML5 Canvas.",
+  "requestFramePermissions": []
+}
